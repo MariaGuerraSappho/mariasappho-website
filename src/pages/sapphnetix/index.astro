@@ -1,0 +1,82 @@
+---
+// Talk page for "Sapphnetix: The Politics of Re-Design" (Improfest-Unicamp, December 2026).
+// Not in the menu or sitemap; reached from the QR code on the slides.
+import Base from '../../layouts/Base.astro';
+
+const pdf = '/sapphnetix/sapphnetix-politics-of-redesign-sappho.pdf';
+type L = { label: string; note?: string; url: string };
+const mine: L[] = [
+  { label: 'The Improvisers Cookbook', note: 'My PhD thesis, open access', url: 'https://pure.hud.ac.uk/ws/portalfiles/portal/67012714/Final_Thesis.pdf' },
+  { label: 'Sappho in Magnesia', note: 'ECHO 8, Orpheus Instituut', url: 'https://echo.orpheusinstituut.be/article/sappho-in-magnesia' },
+  { label: 'Donohue+', note: 'Organised Sound', url: 'https://doi.org/10.1017/S1355771821000121' },
+  { label: 'Resonant Networks', url: '/research/resonant-networks/' },
+  { label: 'I would be an improviser even if I was born on the moon', note: 'Critical Studies in Improvisation 16(1)', url: 'https://doi.org/10.21083/csieci.v16i1.7683' },
+  { label: 'Virtualities', note: 'Book chapter', url: 'https://doi.org/10.5771/9783987402289-337' },
+  { label: 'The Sapphnetic Piano', url: '/work/sapphnetic-piano/' },
+  { label: 'The Sapphnetic Mirror', url: '/work/sapphnetic-mirror/' },
+  { label: 'All my research and publications', url: '/research/' },
+];
+const reading: { heading: string; links: L[] }[] = [
+  { heading: 'Gender, listening and improvisation', links: [
+    { label: 'Maggie Nicols, interviewed by George McKay', url: 'https://georgemckay.org/interviews/maggie-nicols/' },
+    { label: 'Reardon-Smith, Denson and Tomlinson, “Feministing free improvisation”', note: 'Tempo', url: 'https://doi.org/10.1017/S004029821900113X' },
+  ]},
+  { heading: 'The piano: history, tuning, colonial histories', links: [
+    { label: 'Webster, “Solitude and Sandaya: the strange history of pianos in Burma”', note: 'The Appendix', url: 'https://theappendix.net/issues/2013/7/solitude-and-sandaya-the-strange-history-of-pianos-in-burma' },
+    { label: 'Rothstein, “Every piano is a society”', note: 'New York Times', url: 'https://www.nytimes.com/1986/08/24/books/every-piano-is-a-society.html' },
+    { label: 'Alvin Curran, 20th-century piano notes', url: 'http://www.alvincurran.com/writings/20th%20century.html' },
+    { label: 'PASK: Pianists for Alternatively Sized Keyboards', url: 'https://paskpiano.org' },
+  ]},
+  { heading: 'Inside the piano and electronics', links: [
+    { label: 'Andrea Neumann, “Production by subtraction”', note: 'Texte zur Kunst', url: 'https://www.textezurkunst.de/en/112/production-subtraction/' },
+    { label: 'Magda Mayas, Orchestrating timbre', note: 'Research Catalogue', url: 'https://www.researchcatalogue.net/view/382024/382025' },
+    { label: 'Wolfe and tomlinson, The Piano Mill', url: 'https://www.academia.edu/16970067/The_Piano_Mill' },
+    { label: 'Helpinstill grand piano pickups', url: 'https://helpinstill.com/grand-piano-pickups.html' },
+    { label: 'Andrew McPherson, Magnetic Resonator Piano', url: 'https://instrumentslab.org/research/mrp.html' },
+    { label: 'Milligan on Scott McLaughlin', note: 'Tempo 79(311)', url: 'https://doi.org/10.1017/S0040298224000755' },
+    { label: 'Rottle', note: 'Contemporary Music Review, 2023', url: 'https://doi.org/10.1080/07494467.2023.2191070' },
+  ]},
+  { heading: 'Drones and war', links: [
+    { label: 'Pong and Richardson, Drone Aesthetics', note: 'Open access', url: 'https://openhumanitiespress.org/books/titles/drone-aesthetics' },
+    { label: 'Alex Quicho, Small Gods: Perspectives on the Drone', url: 'https://www.collectiveinkbooks.com/zer0-books/our-books/small-gods' },
+    { label: 'Alex Quicho, “Droning across postcolonial borders”', note: 'Asian American Writers’ Workshop', url: 'https://aaww.org/droning-across-postcolonial-borders-an-interview-with-alex-quicho/' },
+  ]},
+];
+const ext = (u: string) => u.startsWith('http') ? { target: '_blank', rel: 'noopener' } : {};
+---
+<Base title="Sapphnetix: The Politics of Re-Design" description="Slides, papers and further reading from Maria Sappho’s talk Sapphnetix: The Politics of Re-Design (Instrument, Technique, Aesthetics)." hidden>
+  <article class="entry">
+    <aside class="rail">
+      <p class="meta">Talk · Improfest-Unicamp 2026</p>
+      <h1>Sapphnetix</h1>
+      <p class="sub">The Politics of Re-Design: Instrument, Technique, Aesthetics</p>
+      <p class="meta">Maria Sappho, University of Glasgow</p>
+    </aside>
+    <div class="content">
+      <p>Thank you for listening. Here are the slides to download, my papers and pieces from the talk, and the further reading, grouped by theme.</p>
+      <nav class="go-further" aria-label="Slides">
+        <a href={pdf} download><span>Download the slides (PDF, 35 slides)</span><span aria-hidden="true">&darr;</span></a>
+        <a href={pdf} target="_blank" rel="noopener"><span>Open the slides in your browser</span><span aria-hidden="true">&nearr;</span></a>
+      </nav>
+
+      <h2 class="section-title">My work in this talk</h2>
+      <nav class="go-further" aria-label="My work in this talk">
+        {mine.map((l) => <a href={l.url} {...ext(l.url)}><span>{l.label}{l.note && <small> · {l.note}</small>}</span><span aria-hidden="true">{l.url.startsWith('http') ? '↗' : '→'}</span></a>)}
+      </nav>
+
+      {reading.map((g) => (
+        <>
+          <h2 class="section-title">{g.heading}</h2>
+          <nav class="go-further" aria-label={g.heading}>
+            {g.links.map((l) => <a href={l.url} {...ext(l.url)}><span>{l.label}{l.note && <small> · {l.note}</small>}</span><span aria-hidden="true">↗</span></a>)}
+          </nav>
+        </>
+      ))}
+
+      <nav class="go-further" aria-label="More">
+        <a href="/"><span>Everything else: mariasappho.com</span><span aria-hidden="true">&rarr;</span></a>
+        <a href="https://eepurl.com/ipSd6k" target="_blank" rel="noopener"><span>Join my newsletter</span><span aria-hidden="true">&nearr;</span></a>
+      </nav>
+    </div>
+  </article>
+</Base>

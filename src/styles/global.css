@@ -247,6 +247,8 @@ main.page { padding-block: clamp(56px, 9vh, 104px) clamp(72px, 12vh, 140px); }
 .go-further { max-width: 62ch; border-top: 1px solid var(--line); }
 .go-further a { display: flex; justify-content: space-between; gap: 16px; padding: 14px 2px; border-bottom: 1px solid var(--line); font: 19px/1.3 var(--serif); color: var(--text); transition: color .2s, padding .2s; }
 .go-further a:hover { color: var(--accent); padding-left: 8px; }
+.go-further small { font: 14px/1.3 var(--sans); color: var(--muted); }
+.content > .go-further + .go-further, .content > .go-further + .section-title { margin-top: 44px; }
 .stage-gesture { width: min(100%, 340px); height: auto; aspect-ratio: 1; }
 .prose:empty { display: none; }
 .prose > :first-child { margin-top: 0; }
