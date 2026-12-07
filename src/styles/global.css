@@ -367,3 +367,23 @@ main.page { padding-block: clamp(56px, 9vh, 104px) clamp(72px, 12vh, 140px); }
   .js .draws .fleck { opacity: 1; }
   html { scroll-behavior: auto; }
 }
+
+/* Press photos page */
+.page-kicker { margin: 0 0 8px; font-size: 14px; }
+.page-kicker a { color: var(--muted); }
+.page-kicker a:hover { color: var(--accent); }
+.photos-intro { margin-bottom: 12px; }
+.photos-all { margin: 0 0 8px; }
+.photos-all a { color: var(--accent); font-size: 15px; }
+.photo-group { margin-top: 36px; }
+.photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 28px 24px; }
+.photo-item { margin: 0; min-width: 0; }
+.photo-item > a { display: block; aspect-ratio: 3 / 2; overflow: hidden; background: #111; }
+.photo-item img { width: 100%; height: 100%; object-fit: cover; transition: opacity .2s; }
+.photo-item > a:hover img { opacity: .85; }
+.photo-item figcaption { display: flex; flex-direction: column; gap: 3px; margin-top: 10px; font: 14px/1.35 var(--sans); }
+.photo-item figcaption strong a { color: var(--text); }
+.photo-item figcaption strong a:hover { color: var(--accent); }
+.photo-item figcaption span { color: var(--muted); }
+.photo-item .dl { margin-top: 4px; color: var(--accent); }
+.photo-item .dl:hover { color: var(--text); }
