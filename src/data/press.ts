@@ -1,5 +1,8 @@
 // Add new reviews, interviews and broadcasts here; they appear on the About page, newest first.
 export const press = [
+  { title: 'Improfest reúne guitarras preparadas e astronomia em SP', outlet: 'KhanList', date: '2026', kind: 'Preview', url: 'https://khanlist.com/story/improfest-rene-guitarras-preparadas-e-astronomia-em-sp-0e3b0fea' },
+  { title: 'Brutalust leva improvisação e pesquisa sonora ao Improfest', outlet: 'KhanList', date: '2026', kind: 'Preview', url: 'https://khanlist.com/story/brutalust-leva-improvisao-e-pesquisa-sonora-ao-improfest-9b0a14ec' },
+  { title: 'Improfest 20 apresenta duo internacional Brutalust no Brasil', outlet: 'Brasil Fora da Caverna', date: '2026', kind: 'Preview', url: 'https://brasilforadacaverna.com.br/improfest-20-apresenta-duo-internacional-brutalust-no-brasil/' },
   { title: 'Celebrating Monk on WFMU', outlet: 'WFMU, Observations of Deviance and destination: OUT', date: '2026', kind: 'Radio', url: 'https://www.wfmu.org/playlists/shows/170524' },
   { title: 'Of Collaboration and Evolution: BUZZ', outlet: 'International Times (Dominic Rivron)', date: '2026', kind: 'Review', url: 'https://internationaltimes.it/164630-2/' },
   { title: 'Relistening: Celebrating Monk', outlet: 'International Times (Dominic Rivron)', date: '2026', kind: 'Review', quote: '‘Monk at the Border’ by Maria Sappho is a magical piece', url: 'https://internationaltimes.it/relistening/' },

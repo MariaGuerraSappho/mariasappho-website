@@ -31,6 +31,7 @@ const external = (href?: string) => href?.startsWith('http') ? { target: '_blank
           {e.href ? <a href={e.href} {...external(e.href)}>{e.title}</a> : <strong>{e.title}</strong>}
           <span>{e.where}</span>
           <p>{e.note}</p>
+          {'links' in e && e.links && <ul class="event-links">{e.links.map((l) => <li><a href={l.url} {...external(l.url)}>{l.label}{l.url.startsWith('http') && ' \u2197'}</a></li>)}</ul>}
         </div>
       </li>
     ))}

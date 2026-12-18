@@ -1,35 +1,11 @@
 // Edit this file to keep the Now page current. Move items to `recent` once they have happened.
 export const upcoming = [
   {
-    when: '26–28 Nov 2026', title: 'GIOfest XVIII', where: 'Glasgow Improvisers Orchestra festival, Glasgow',
-    note: 'I’m performing across the whole festival and helping to organise it: three days of free events with Maggie Nicols, Rie Nakajima, Corey Mwamba, Rob Burke and Anna Kaluza.',
-    href: 'https://www.glasgowimprovisersorchestra.com/giofest/xviii/',
-    links: [
-      { label: 'Full programme', url: 'https://www.glasgowimprovisersorchestra.com/giofest/xviii/programme/' },
-      { label: 'Thu 26: Night 1, Glasgow School of Art', url: 'https://www.eventbrite.co.uk/e/glasgow-improvisers-orchestra-festival-xviii-night-1-tickets-2002526575895' },
-      { label: 'Fri 27: Night 2, The Old Hairdresser’s', url: 'https://www.eventbrite.co.uk/e/glasgow-improvisers-orchestra-festival-xviii-night-2-tickets-2002565993795' },
-      { label: 'Sat 28: Night 3, University of Glasgow Concert Hall', url: 'https://www.eventbrite.co.uk/e/glasgow-improvisers-orchestra-festival-xviii-night-3-tickets-2002567061990' },
-    ],
-  },
-  {
-    when: '1–4 Dec 2026', title: 'Improfest-Unicamp', where: 'Unicamp, Campinas',
-    note: 'Four days with Improfest-Unicamp at the Universidade Estadual de Campinas, opening the Brazil strand of SYZYGY. The full programme and links are coming soon.',
-    href: '/work/syzygy/',
-  },
-  {
-    when: '12 Dec 2026', title: 'Improfest: Brutalust and Paulo Hartmann', where: 'Audio Rebel, Botafogo, Rio de Janeiro',
-    note: 'The 19th Improfest, and its first edition in Rio. Brutalust (Colin Frank and me) play as a trio with Brazilian guitarist Paulo Hartmann on prepared guitar, reunited after playing together with the Glasgow Improvisers Orchestra. Saturday afternoon, R$35 in advance, R$45 on the door.',
+    when: '19 Dec 2026', title: 'Improfest 21: Saturnália', where: 'Instituto Principia, Bela Vista, São Paulo',
+    note: 'Brutalust (Colin Frank and me) close out the Brazil trip at an afternoon-to-night Improfest of experimental music, art and science, with André Abujamra, the g(R)itar prepared-guitar orchestra, ANØMALOG and Meta Golova, plus a swap fair and a chance to look at Saturn through a telescope. We play 21:30–22:00.',
     href: '/collaborations/brutalust/',
     links: [
-      { label: 'Tickets and details', url: 'https://audiorebel.com.br/agenda/improfest-brutalust-e-paulo-hartmann-na-audio-rebel' },
-    ],
-  },
-  {
-    when: '15 Dec 2026', title: 'Improfest: Brutalust and Paulo Hartmann', where: 'Sesc 24 de Maio, São Paulo',
-    note: 'Brutalust (Colin Frank and me) with Paulo Hartmann, as part of Improfest: free improvisation, experimental music and new sound technologies. Tuesday, 8pm, in the theatre. Tickets R$15–50, on sale online from 8 December at 5pm (Brazil time).',
-    href: '/collaborations/brutalust/',
-    links: [
-      { label: 'Tickets and details', url: 'https://www.sescsp.org.br/programacao/brutalust/' },
+      { label: 'Tickets and programme', url: 'https://www.sympla.com.br/evento/improfest-21-saturnalia/3565738' },
     ],
   },
   {
@@ -53,6 +29,10 @@ export const upcoming = [
 ];
 
 export const recent = [
+  { when: 'December 2026', title: 'Improfest: Brutalust', where: 'Sesc 24 de Maio, São Paulo', note: 'Brutalust (Colin Frank and me) with Paulo Hartmann, in the Sesc 24 de Maio theatre as part of Improfest.', href: '/collaborations/brutalust/', links: [{ label: 'Sesc listing', url: 'https://www.sescsp.org.br/programacao/improfest_brutalust/' }] },
+  { when: 'December 2026', title: 'Improfest: Brutalust and Paulo Hartmann', where: 'Audio Rebel, Botafogo, Rio de Janeiro', note: 'Improfest’s first edition in Rio: Brutalust as a trio with Paulo Hartmann on prepared guitar.', href: '/collaborations/brutalust/', links: [{ label: 'Audio Rebel listing', url: 'https://audiorebel.com.br/agenda/improfest-brutalust-e-paulo-hartmann-na-audio-rebel' }] },
+  { when: 'December 2026', title: 'Improfest-Unicamp', where: 'Unicamp, Campinas', note: 'Four days at the Universidade Estadual de Campinas: a day-long SYZYGY workshop and the talk Designing Mixed-Reality Worlds for Sonic Exploration with Colin Frank, a Sapphnetix performance, my talk Sapphnetix: The Politics of Re-Design, Projeto P as a trio with Fred Frith and Manu Falleiros, and a SYZYGY concert before Fred Frith’s closing concert.', href: '/work/syzygy/', links: [{ label: 'Full programme', url: 'https://www.nics.unicamp.br/improfest-unicamp/' }, { label: 'Talk slides and reading list', url: '/sapphnetix/' }] },
+  { when: 'November 2026', title: 'GIOfest XVIII', where: 'Glasgow', note: 'Three days of the Glasgow Improvisers Orchestra festival, which I helped to organise, with Maggie Nicols, Rie Nakajima, Corey Mwamba, Rob Burke and Anna Kaluza.', href: 'https://www.glasgowimprovisersorchestra.com/giofest/xviii/' },
   { when: 'November 2026', title: 'SYZYGY at SOUND/IMAGE', where: 'University of Greenwich, London', note: 'A mixed-reality composition workshop by Brutalust Immersive Studios.', href: '/work/syzygy/' },
   { when: 'October 2026', title: 'BUZZ', where: 'Glasgow Improvisers Orchestra with Fred Frith', note: 'New album on scatterArchive, with me on piano.', href: '/work/buzz/' },
   { when: 'September 2026', title: 'Rivers and Other Mother Tongues', where: 'Gaudeamus Festival, Utrecht', note: 'A site-responsive iteration of ZEMI, in Resisting Waters.', href: '/work/rivers-and-other-mother-tongues/' },
@@ -67,8 +47,5 @@ export const recent = [
 
 // Shown on the home page until the date passes, then they disappear by themselves.
 export const homeNext = [
-  { label: 'GIOfest XVIII, Glasgow, 26–28 Nov', href: '/now/', until: '2026-11-29' },
-  { label: 'Improfest-Unicamp, Campinas, 1–4 Dec', href: '/work/syzygy/', until: '2026-12-05' },
-  { label: 'Improfest: Brutalust and Paulo Hartmann, Rio de Janeiro, 12 Dec', href: '/collaborations/brutalust/', until: '2026-12-13' },
-  { label: 'Improfest: Brutalust and Paulo Hartmann, São Paulo, 15 Dec', href: '/collaborations/brutalust/', until: '2026-12-16' },
+  { label: 'Improfest 21: Saturnália, Brutalust, São Paulo, 19 Dec', href: '/now/', until: '2026-12-20' },
 ];
